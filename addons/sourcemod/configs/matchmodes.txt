@@ -4,7 +4,7 @@
 	{
 		"balmod"
 		{
-			"name" "Balmod 1.2c"
+			"name" "Balmod 1.3"
 		}
 
 	}
