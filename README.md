@@ -13,4 +13,4 @@ Ah, I give up on this. I'll just give a tl;dr
 - Increased melee resistence to tanks (So don't fucking do it!)
 - Removal of pitchforks for Baseball bats (It's too inconsistent to be useful in a good 66% of situations)
 
-  Any questions about the config and any suggestions, feel free to suggest on the discord (https://discord.gg/9WFFRhUZGw)
+  Any questions about the config and any suggestions, feel free to suggest on the discord (https://discord.gg/9WFFRhUZG)
